@@ -1,0 +1,4 @@
+interface:
+  display_name: "书籍讲解演示 HTML"
+  short_description: "审查书籍笔记或文档，为内容提炼主题视觉并生成少字、可演讲的 HTML 演示"
+  default_prompt: "使用 $doc-to-explainer 把这份读书笔记做成符合本书主题风格的演讲演示 HTML。"
